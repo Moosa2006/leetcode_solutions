@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Moosa2006/leetcode_solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Moosa2006/leetcode_solutions/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/Moosa2006/leetcode_solutions/tree/master/0148-sort-list) |
+| [0191-number-of-1-bits](https://github.com/Moosa2006/leetcode_solutions/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Moosa2006/leetcode_solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0493-reverse-pairs](https://github.com/Moosa2006/leetcode_solutions/tree/master/0493-reverse-pairs) |
 ## Binary Indexed Tree
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Moosa2006/leetcode_solutions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Moosa2006/leetcode_solutions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Moosa2006/leetcode_solutions/tree/master/0137-single-number-ii) |
+| [0191-number-of-1-bits](https://github.com/Moosa2006/leetcode_solutions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Moosa2006/leetcode_solutions/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Moosa2006/leetcode_solutions/tree/master/0260-single-number-iii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Moosa2006/leetcode_solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
