@@ -11,13 +11,11 @@ public:
             while(sum > goal){
                 sum-=nums[left];
                 left++;
-
             }
             cnt+= i-left+1;
         }
         return cnt;
     }
-        
     int numSubarraysWithSum(vector<int>& nums, int goal) {
         return countAtmost(nums,goal) - countAtmost(nums,goal-1);
     }
