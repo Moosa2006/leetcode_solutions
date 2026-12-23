@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/Moosa2006/leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Moosa2006/leetcode_solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Moosa2006/leetcode_solutions/tree/master/0162-find-peak-element) |
+| [0204-count-primes](https://github.com/Moosa2006/leetcode_solutions/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/Moosa2006/leetcode_solutions/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/Moosa2006/leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/Moosa2006/leetcode_solutions/tree/master/0228-summary-ranges) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Moosa2006/leetcode_solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Moosa2006/leetcode_solutions/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/Moosa2006/leetcode_solutions/tree/master/0050-powx-n) |
+| [0204-count-primes](https://github.com/Moosa2006/leetcode_solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Moosa2006/leetcode_solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Moosa2006/leetcode_solutions/tree/master/0258-add-digits) |
 | [0282-expression-add-operators](https://github.com/Moosa2006/leetcode_solutions/tree/master/0282-expression-add-operators) |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Moosa2006/leetcode_solutions/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Moosa2006/leetcode_solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Sliding Window
 |  |
@@ -497,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Moosa2006/leetcode_solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/Moosa2006/leetcode_solutions/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Moosa2006/leetcode_solutions/tree/master/1201-ugly-number-iii) |
 ## Pigeonhole Principle
@@ -531,4 +535,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/Moosa2006/leetcode_solutions/tree/master/1051-height-checker) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Moosa2006/leetcode_solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Moosa2006/leetcode_solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Moosa2006/leetcode_solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
