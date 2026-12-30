@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Moosa2006/leetcode_solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Moosa2006/leetcode_solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/Moosa2006/leetcode_solutions/tree/master/0704-binary-search) |
+| [0735-asteroid-collision](https://github.com/Moosa2006/leetcode_solutions/tree/master/0735-asteroid-collision) |
 | [0860-lemonade-change](https://github.com/Moosa2006/leetcode_solutions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Moosa2006/leetcode_solutions/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Moosa2006/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Moosa2006/leetcode_solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Moosa2006/leetcode_solutions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Moosa2006/leetcode_solutions/tree/master/0678-valid-parenthesis-string) |
+| [0735-asteroid-collision](https://github.com/Moosa2006/leetcode_solutions/tree/master/0735-asteroid-collision) |
 | [0856-score-of-parentheses](https://github.com/Moosa2006/leetcode_solutions/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Moosa2006/leetcode_solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Moosa2006/leetcode_solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -499,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Moosa2006/leetcode_solutions/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Moosa2006/leetcode_solutions/tree/master/0412-fizz-buzz) |
+| [0735-asteroid-collision](https://github.com/Moosa2006/leetcode_solutions/tree/master/0735-asteroid-collision) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Moosa2006/leetcode_solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Moosa2006/leetcode_solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Moosa2006/leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
